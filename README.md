@@ -20,7 +20,7 @@ Installing the DiGi Gate V2 software on your SVXLink Raspberry Pi is incredibly 
 1. Download the latest release package from the [GitHub Releases](https://github.com/fahadmieaji/digi_gate_oled_svxlink) page.
 2. Install the package using your terminal:
    ```bash
-   sudo apt install ./svxlink-oled-protected-1.0.21_armhf.deb
+   sudo dpkg -i svxlink-oled-protected-*.deb
    ```
    *(That's it! The software is pre-compiled for maximum performance on Raspberry Pi and will start running automatically alongside your SVXLink service.)*
 
